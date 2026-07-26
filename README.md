@@ -23,12 +23,19 @@ A creativity tool that combines structured fields — industry, medium, delivera
 ## 🔨 In Progress
 
 ### JobHunter — Chrome Extension
-A Chrome extension that logs roles as you browse job boards — capturing what you've reviewed and applied to — so an active search stays organised and interview-ready.
+A Chrome extension that captures Seek job listings and extracts skills locally (keyword/regex, no API). Chart.js pipeline dashboard. LLM-assisted resume/cover-letter tooling planned.
 **Stack:** JavaScript · Chrome Extension APIs (Manifest V3) · assisted by Claude
+**Code:** [github.com/adevcalledkyle/jobTracker_browserExt](https://github.com/adevcalledkyle/jobTracker_browserExt)
+
+### SQL Guild — Learn-SQL Game
+
+Learn SQL by playing through a fantasy RPG: write **real queries** against a seeded game-world database (characters, quests, creatures, items) to clear narrative levels, with a separate free-practice mode. Queries execute against an in-memory SQLite database — safe arbitrary-SQL execution by design. In active development: core engine and first levels working, visual polish and progress persistence underway. **Code:** github.com/adevcalledkyle/sql-guild · 
+**Stack:** Next.js · TypeScript · better-sqlite3 · Tailwind CSS
+**Code:** [github.com/adevcalledkyle/sql-guild](https://github.com/adevcalledkyle/sql-guild)
 
 ### Photography Portfolio
-A responsive photography portfolio built on a headless-CMS architecture with ISR and analytics integration — doubling as a case study in a Figma-to-code workflow.
-**Stack:** Next.js · Sanity CMS · Tailwind CSS · Vercel · Google Analytics
+
+A Next.js portfolio for my photography, built with a focus on **discoverability** — SEO, semantic metadata, Open Graph tags, image optimisation, and fast load performance so the work actually gets found and shares well. **Stack:** Next.js · TypeScript · Tailwind CSS · Vercel
 
 ---
 
