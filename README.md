@@ -30,8 +30,8 @@ A Chrome extension that captures Seek job listings and extracts skills locally (
 ### SQL Guild — Learn-SQL Game
 
 Learn SQL by playing through a fantasy RPG: write **real queries** against a seeded game-world database (characters, quests, creatures, items) to clear narrative levels, with a separate free-practice mode. Queries execute against an in-memory SQLite database — safe arbitrary-SQL execution by design. In active development: core engine and first levels working, visual polish and progress persistence underway. **Code:** github.com/adevcalledkyle/sql-guild · 
+**🔗 Live:** [sql-guild](https://sql-guild.vercel.app/)  ·  **Code:** [github.com/adevcalledkyle/sql-guild](https://github.com/adevcalledkyle/sql-guild)
 **Stack:** Next.js · TypeScript · better-sqlite3 · Tailwind CSS
-**Code:** [github.com/adevcalledkyle/sql-guild](https://github.com/adevcalledkyle/sql-guild)
 
 ### Photography Portfolio
 
